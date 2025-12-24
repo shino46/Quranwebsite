@@ -1,0 +1,5 @@
+{
+  "name": "Quranic Academy Management",
+  "description": "A comprehensive system for managing students, teachers, classes, attendance, fees, and assignments with an elegant Islamic-themed interface. Features role-based access for administrators and teachers.",
+  "requestFramePermissions": []
+}
